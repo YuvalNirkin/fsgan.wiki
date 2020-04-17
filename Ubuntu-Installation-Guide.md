@@ -107,7 +107,6 @@ Suggested directory structure
 sudo mkdir -p /data
 sudo chown <user>:<group> /data
 mkdir -p /data/dev/projects
-mkdir -p /data/dev/shared
 mkdir -p /data/datasets
 mkdir -p /data/output
 ```
@@ -121,6 +120,6 @@ git clone https://github.com/YuvalNirkin/fsgan
 
 Add to Python path
 ```Bash
-echo 'export PYTHONPATH=$PYTHONPATH:/data/dev/projects:/data/dev/shared' >> ~/.profile
+echo 'export PYTHONPATH=$PYTHONPATH:/data/dev/projects' >> ~/.profile
 source ~/.profile
 ```
