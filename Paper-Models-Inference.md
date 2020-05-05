@@ -34,7 +34,7 @@ python face_swap_video2video_batch.py <root directory> <pairs list file> -o <out
 
 ### Image to Video Face Swapping
 ```Bash
-python face_swap_image2video.py <source video> -t <target video> -o <output directory>
+python face_swap_image2video.py <source image> -t <target video> -o <output directory>
 ```
 
 ### Video to Images Face Swapping
