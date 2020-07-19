@@ -79,6 +79,11 @@ make -j8
 sudo make install
 sudo ldconfig
 ```
+### Update 2020
+install opencv 4.3.0 easily with this command:
+```Bash
+pip3 install opencv-python
+```
 
 ### FFmpeg
 ```Bash
