@@ -23,6 +23,10 @@ rm Anaconda3-2020.02-Linux-x86_64.sh
 ```
 
 ### OpenCV
+Quick installation using pip:
+```Bash
+pip3 install opencv-python
+```
 Note: Some conda versions of OpenCV are missing the "avc1" codec that is used in this repository.
 The following is the preferred way to install OpenCV:
 
@@ -78,11 +82,6 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 make -j8
 sudo make install
 sudo ldconfig
-```
-### Update 2020
-install opencv 4.3.0 easily with this command:
-```Bash
-pip3 install opencv-python
 ```
 
 ### FFmpeg
