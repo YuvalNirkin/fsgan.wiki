@@ -93,7 +93,8 @@ sudo apt-get install ffmpeg
 
 ## Python packages
 ```Bash
-conda install pytorch torchvision cudatoolkit=10.1 -c pytorch
+conda install -c conda-forge cudatoolkit
+conda install pytorch torchvision -c pytorch
 conda install -c conda-forge yacs
 pip install --upgrade tensorflow
 pip install tensorboardX
