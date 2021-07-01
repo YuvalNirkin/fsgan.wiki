@@ -57,7 +57,9 @@ Numpy dependency
 conda install numpy
 ```
 
-Build from source
+Build from source see
+https://linuxize.com/post/how-to-install-opencv-on-ubuntu-20-04/
+
 ```Bash
 wget -O opencv.zip https://github.com/opencv/opencv/archive/4.3.0.zip
 unzip opencv.zip
