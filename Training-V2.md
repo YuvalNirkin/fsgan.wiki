@@ -1,6 +1,6 @@
 ### Data preparation
 Download the [IJB-C dataset](https://www.nist.gov/itl/iad/ig/ijb-c-dataset-request-form) (used in the paper) 
-or alternatively use any other source of high resolution videos will be fine as well.
+or alternatively any other source of high resolution videos will be fine as well.
 
 The videos should be placed in a flat directory structure.
 
