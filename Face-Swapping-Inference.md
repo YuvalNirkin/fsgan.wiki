@@ -11,8 +11,8 @@ python swap.py SOURCE -t TARGET -o OUTPUT [FLAGS]
 
 For **_best quality_** follow this example:
 ```Bash
-cd fsgan/inference
-python swap.py ../docs/examples/shinzo_abe.mp4 -t ../docs/examples/conan_obrien.mp4 -o . --finetune --finetune_save --seg_remove_mouth
+# From FSGAN's root directory
+python fsgan/inference/swap.py docs/examples/shinzo_abe.mp4 -t docs/examples/conan_obrien.mp4 -o . --finetune --finetune_save --seg_remove_mouth
 ```
 ![Example](media/swap_v0.gif)  
 **_finetune:_** enable an initial finetuning stage of the reenactment generator  
@@ -21,26 +21,30 @@ python swap.py ../docs/examples/shinzo_abe.mp4 -t ../docs/examples/conan_obrien.
 
 For **_best performance_** follow this example:
 ```
-python swap.py ../docs/examples/shinzo_abe.mp4 -t ../docs/examples/conan obrien.mp4 -o . --seg_remove_mouth
+# From FSGAN's root directory
+python fsgan/inference/swap.py docs/examples/shinzo_abe.mp4 -t docs/examples/conan obrien.mp4 -o . --seg_remove_mouth
 ```
 
 ### Additional output options
 Output cropped video:
 ```Bash
-python swap.py ../docs/examples/shinzo_abe.mp4 -t ../docs/examples/conan_obrien.mp4 -o . --output_crop -f -fs -srm
+# From FSGAN's root directory
+python swap.py docs/examples/shinzo_abe.mp4 -t docs/examples/conan_obrien.mp4 -o . --output_crop -f -fs -srm
 ```
 ![Example](media/swap_cropped.gif)  
 
 Output cropped video with together with the queried source frames from the appearance map and the target frame:
 ```Bash
-python swap.py ../docs/examples/shinzo_abe.mp4 -t ../docs/examples/conan_obrien.mp4 -o . --verbose 1 -f -fs -srm
+# From FSGAN's root directory
+python fsgan/inference/swap.py docs/examples/shinzo_abe.mp4 -t docs/examples/conan_obrien.mp4 -o . --verbose 1 -f -fs -srm
 ```
 ![Example](media/swap_v1.gif)  
 First three columns are the queried source frames, the 4th column is the result, and the last column is the target frame.
 
 Output all available information including intermediate stages (useful for debugging):
 ```Bash
-python swap.py ../docs/examples/shinzo_abe.mp4 -t ../docs/examples/conan_obrien.mp4 -o . --verbose 2 -f -fs -srm
+# From FSGAN's root directory
+python fsgan/inference/swap.py docs/examples/shinzo_abe.mp4 -t docs/examples/conan_obrien.mp4 -o . --verbose 2 -f -fs -srm
 ```
 ![Example](media/swap_v2.gif)
 Left: the appearance map. The green dots represent the source views (after filtering close views),
